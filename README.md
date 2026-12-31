@@ -5,7 +5,7 @@ Turns any image, GIF or short video into live ASCII art, drawn in the picture's 
 ## Project structure
 
 ```
-ascii-eyes/
+ascii-art/
 ├── ascii_art.py
 ├── README.md
 └── requirements.txt
