@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor
+.vscode/
+
+# Images
+*.jpg
+*.jpeg
+*.jfif
+*.png
+*.gif
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.avif
+*.heic
+*.heif
+*.ico
+*.tga
+*.ppm
+*.pgm
+*.jp2
+*.psd
+*.svg
+
+# Videos
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.m4v
+*.wmv
+*.flv
+*.mpg
+*.mpeg
+*.3gp
+*.3g2
+*.mts
+*.m2ts
+*.ts
+*.ogv
+*.vob
+
+# Audio
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
